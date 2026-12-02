@@ -198,3 +198,119 @@ body {
     font-size: 12px;
   }
 }
+
+/* Search Input */
+
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto 35px;
+  padding: 15px 20px;
+  border: 1px solid #e5d8cc;
+  border-radius: 30px;
+  outline: none;
+  font-size: 15px;
+  background: white;
+}
+
+.search-input:focus {
+  border-color: #e87935;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px 15px;
+  color: #777;
+}
+
+/* Clickable Recipe Card */
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Recipe Detail Page */
+
+.recipe-detail {
+  min-height: 100vh;
+  padding-bottom: 70px;
+}
+
+.detail-hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f8eadc;
+}
+
+.detail-emoji {
+  font-size: 100px;
+  margin-bottom: 20px;
+}
+
+.detail-hero h1 {
+  font-size: clamp(32px, 5vw, 50px);
+  margin-bottom: 20px;
+}
+
+.detail-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #777;
+}
+
+.detail-content {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 0 25px;
+}
+
+.ingredients,
+.steps {
+  margin-bottom: 45px;
+}
+
+.detail-content h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #29231f;
+}
+
+.ingredients ul,
+.steps ol {
+  padding-left: 25px;
+  line-height: 2.2;
+  color: #555;
+}
+
+.back-link {
+  display: inline-block;
+  color: #e87935;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .detail-hero {
+    padding: 45px 15px;
+  }
+
+  .detail-emoji {
+    font-size: 75px;
+  }
+
+  .detail-content {
+    margin: 35px auto;
+  }
+
+  .detail-meta {
+    gap: 10px;
+    font-size: 13px;
+  }
+}
+

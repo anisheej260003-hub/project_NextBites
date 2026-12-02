@@ -1,4 +1,5 @@
 
+import Link from "next/link";
 import type { Recipe } from "../data/recipes";
 
 export default function RecipeCard({
@@ -7,7 +8,10 @@ export default function RecipeCard({
   recipe: Recipe;
 }) {
   return (
-    <div className="card">
+    <Link
+      href={`/recipe/${recipe.id}`}
+      className="card"
+    >
       <div className="card-art">
         {recipe.emoji}
       </div>
@@ -21,6 +25,6 @@ export default function RecipeCard({
           <span>{recipe.cuisine}</span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
